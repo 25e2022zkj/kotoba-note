@@ -1,0 +1,14 @@
+[
+  { "word": "締め切り", "reading": "しめきり", "meaning": "截止日期 / deadline", "example": "レポートの締め切りは金曜日です。", "scene": "授業" },
+  { "word": "履修登録", "reading": "りしゅうとうろく", "meaning": "选课登记", "example": "来週までに履修登録をしてください。", "scene": "授業" },
+  { "word": "欠席", "reading": "けっせき", "meaning": "缺席", "example": "熱があるので、今日は欠席します。", "scene": "授業" },
+  { "word": "提出", "reading": "ていしゅつ", "meaning": "提交", "example": "課題はこのフォームから提出します。", "scene": "授業" },
+  { "word": "シフト", "reading": "シフト", "meaning": "排班", "example": "来週のシフトを出してください。", "scene": "アルバイト" },
+  { "word": "まかない", "reading": "まかない", "meaning": "员工餐", "example": "このお店はまかないが出ます。", "scene": "アルバイト" },
+  { "word": "かしこまりました", "reading": "かしこまりました", "meaning": "明白了（敬语）", "example": "ご注文、かしこまりました。", "scene": "アルバイト" },
+  { "word": "交通費", "reading": "こうつうひ", "meaning": "交通费", "example": "交通費は月に5000円まで出ます。", "scene": "アルバイト" },
+  { "word": "在留カード", "reading": "ざいりゅうカード", "meaning": "在留卡", "example": "在留カードはいつも持っていてください。", "scene": "生活" },
+  { "word": "住民票", "reading": "じゅうみんひょう", "meaning": "住民票（居住证明）", "example": "区役所で住民票をもらいました。", "scene": "生活" },
+  { "word": "燃えるゴミ", "reading": "もえるゴミ", "meaning": "可燃垃圾", "example": "燃えるゴミは月曜日と木曜日です。", "scene": "生活" },
+  { "word": "粗大ゴミ", "reading": "そだいゴミ", "meaning": "大型垃圾", "example": "粗大ゴミは予約してから出します。", "scene": "生活" }
+]
